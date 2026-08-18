@@ -1,0 +1,9 @@
+block_id,forecast_mean,forecast_min,latest_level_m,depletion_pct_36m,risk_category,priority_rank,remediation_priority,block_name,state,zone
+B006,13.726815160315322,9.44162572882285,18.162,24.420134564941513,Critical,1,Immediate intervention + intensive monitoring,Block F,Odisha,Hilly
+B003,18.02453065927323,12.89067114898996,23.239,22.438441158082416,Critical,1,Immediate intervention + intensive monitoring,Block C,Odisha,Semi-arid
+B001,21.366462808177484,19.258489490285143,23.401,8.694231835487866,Moderate,3,Preventive recharge + extraction monitoring,Block A,Odisha,Coastal
+B007,21.88162299489368,20.134507887155277,23.627,7.387213802456174,Moderate,3,Preventive recharge + extraction monitoring,Block G,Odisha,Agricultural
+B002,22.125936723301145,20.68010782641486,23.666,6.5074929295143065,Moderate,3,Preventive recharge + extraction monitoring,Block B,Odisha,Coastal
+B004,22.73531505950287,21.691134232710517,23.786,4.417240984180322,Low,4,Routine monitoring + conservation,Block D,Odisha,Semi-arid
+B008,25.053453078912476,24.331666648497677,25.777,2.806947748331944,Low,4,Routine monitoring + conservation,Block H,Odisha,Agricultural
+B005,23.92028910867368,23.430400404706923,24.414,2.022244987819788,Low,4,Routine monitoring + conservation,Block E,Odisha,Hilly

@@ -1,0 +1,14 @@
+{
+  "forecast_horizon_months": 36,
+  "arima_order": [
+    1,
+    1,
+    1
+  ],
+  "risk_thresholds_pct": {
+    "Low": 5,
+    "Moderate": 12,
+    "High": 20
+  },
+  "unit": "metres (groundwater level elevation)"
+}
